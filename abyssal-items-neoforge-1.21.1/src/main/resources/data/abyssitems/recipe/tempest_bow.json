@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"minecraft:bow"},{"item":"minecraft:nether_star"},
+ {"item":"minecraft:lightning_rod"},{"item":"minecraft:lightning_rod"},{"item":"minecraft:breeze_rod"},{"item":"minecraft:breeze_rod"}],
+ "result":{"id":"abyssitems:tempest_bow","count":1}}
