@@ -1,3 +1,0 @@
-{"type":"minecraft:crafting_shaped","pattern":["DND","GGG"],
- "key":{"D":{"item":"minecraft:diamond"},"N":{"item":"minecraft:nether_star"},"G":{"item":"minecraft:gold_block"}},
- "result":{"id":"abyssitems:tusu_crown","count":1}}
